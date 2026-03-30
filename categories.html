@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maseru TV - Program Schedule</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h2 class="logo">Maseru TV</h2>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="categories.html" class="nav-link active">Schedule</a></li>
+                <li><a href="article.html" class="nav-link">Shows</a></li>
+                <li><a href="multimedia.html" class="nav-link">Videos</a></li>
+                <li><a href="contact.html" class="nav-link">About</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Today's Schedule</h1>
+            <p>Full programming grid for Maseru TV Channel 7</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="schedule">
+            <h2>Weekday Schedule</h2>
+            <table style="width: 100%; border-collapse: collapse; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+                <thead>
+                    <tr style="background: #1e40af; color: white;">
+                        <th style="padding: 1rem; text-align: left;">Time</th>
+                        <th style="padding: 1rem; text-align: left;">Program</th>
+                        <th style="padding: 1rem;">Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr style="border-bottom: 1px solid #e5e7eb;">
+                        <td style="padding: 1rem; font-weight: bold;">06:00</td>
+                        <td>Morning Show</td>
+                        <td>Breakfast news + weather</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #e5e7eb;">
+                        <td style="padding: 1rem; font-weight: bold;">08:00</td>
+                        <td>Children Learning</td>
+                        <td>Educational cartoons</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #e5e7eb;">
+                        <td style="padding: 1rem; font-weight: bold;">12:00</td>
+                        <td>Maseru News</td>
+                        <td>Midday bulletin</td>
+                    </tr>
+                    <tr style="border-bottom: 1px solid #e5e7eb;">
+                        <td style="padding: 1rem; font-weight: bold;">20:00</td>
+                        <td>Evening Magazine</td>
+                        <td>Interviews + lifestyle</td>
+                    </tr>
+                    <tr>
+                        <td style="padding: 1rem; font-weight: bold;">22:00</td>
+                        <td id="morning">Late News</td>
+                        <td>Final headlines + sports</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p><a href="index.html">← Home</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
